@@ -1,8 +1,8 @@
 # News Image 28 Nov 2026
 
-[![make.fun](https://make.fun/b/news-image-20261128/badge.svg)](https://make.fun/bounty/news-image-20261128)
-[![GitHub](https://img.shields.io/badge/github-R3D--4RMY%2Fnews--image--28nov-blue)](https://github.com/R3D-4RMY/news-image-28nov)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/R3D-4RMY/news-image-28nov/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/R3D-4RMY/news-image-28nov/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A code-drawn newspaper front page summing up Saturday 28 November 2026:
 **THE WORLD TODAY** — quake shakes Southern California, Macy's 100th parade
